@@ -1,0 +1,26 @@
+
+{
+  "status": true,
+  "status_react": true,
+  "game_version": "31.0",
+  "versao_data": "10.0",
+  "game_url": "https://apilauncherbmrp.com/launcher/BMRP.apk",
+  "game_url_react": "https://apilauncherbmrp.com/launcher/BMRP2.apk",
+  "game_version_react": "20.3",
+  "versao_data_react": "1.0",
+  "url_apk": "https://apilauncherbmrp.com/launcher/BMRP.apk",
+  "url_game_files": "https://apilauncherbmrp.com/launcher/databmrp.zip",
+  "url_game_files_original": "https://apilauncherbmrp.com/launcher/dataoriginal.zip",
+  "arz_status": true,
+  "arz_version": "16.3",
+  "discord": "https://discord.gg/yr4Fq4en37",
+  "changelog": "https://apilauncherbmrp.com/launcher/changelog.json",
+  "servers": "https://modslucas63-dev.github.io/servers.json",
+  "banned": "https://apilauncherbmrp.com/launcher/banned.json",
+  "full_list": "https://apilauncherbmrp.com/launcher/games-files-full.json",
+  "lite_list": "https://apilauncherbmrp.com/launcher/games-files-lite.json",
+  "samp_list": "https://apilauncherbmrp.com/launcher/games-files-samp.json",
+  "new_list": "https://apilauncherbmrp.com/launcher/games-files-new.json",
+  "foto_banner": "https://i.imgur.com/TdPyOeh.png",
+  "link_banner": "https://brasilmobileroleplay.com/catalogo/"
+}
